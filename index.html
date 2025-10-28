@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposal for Sweet Art by Ankita</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Load Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Playfair+Display:wght@500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- Configure Tailwind to use the custom fonts -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'sans': ['Inter', 'sans-serif'],
+                        'serif': ['Playfair Display', 'serif'],
+                    },
+                    colors: {
+                        'brand-pink': {
+                            '50': '#FFF5F7',
+                            '100': '#FFE4E9',
+                            '700': '#BE185D',
+                            '800': '#9D174D',
+                            '900': '#831843',
+                        },
+                        'brand-gold': {
+                            '400': '#FACC15', // Lighter, gleeful gold
+                            '500': '#EAB308',
+                            '600': '#CA8A04',
+                            '900': '#78350F', // For dark text on gold bg
+                        }
+                    },
+                    animation: {
+                        'bounce-slow': 'bounce 2s infinite',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* A little extra polish */
+        .mockup-scrollbar::-webkit-scrollbar {
+            width: 8px;
+        }
+        .mockup-scrollbar::-webkit-scrollbar-track {
+            background: #f1f1f1;
+        }
+        .mockup-scrollbar::-webkit-scrollbar-thumb {
+            background: #d1d5db; /* gray-300 */
+            border-radius: 4px;
+        }
+        .mockup-scrollbar::-webkit-scrollbar-thumb:hover {
+            background: #9ca3af; /* gray-400 */
+        }
+    </style>
+</head>
+<body class="font-sans bg-white text-gray-800 antialiased">
+
+    <!-- 
+      Section 1: The Hero
+      A personalized, high-impact welcome.
+    -->
+    <section class="h-screen min-h-[600px] flex items-center justify-center bg-brand-pink-50 relative">
+        <div class="container mx-auto px-6 py-20 text-center max-w-4xl">
+            <span class="text-brand-gold-600 font-medium tracking-wide uppercase text-sm">A proposal for Sweet Art by Ankita</span>
+            <h1 class="font-serif text-5xl md:text-7xl font-bold text-brand-pink-900 mt-5">
+                Hi Ankita. You're an artist.
+            </h1>
+            <p class="font-serif text-3xl md:text-5xl font-medium text-gray-700 mt-3 leading-tight">
+                Your business should be a masterpiece, not a chaotic WhatsApp chat.
+            </p>
+            <a href="#problem" class="absolute bottom-12 left-1/2 -translate-x-1/2 text-brand-pink-800 animate-bounce-slow">
+                <span class="text-sm font-medium">See how</span>
+                <svg class="w-6 h-6 mx-auto mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+            </a>
+        </div>
+    </section>
+
+    <!-- 
+      Section 2: The Problem (Visualized)
+      Directly contrasts the "before" (chaos) and "after" (control).
+    -->
+    <section id="problem" class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-gray-900 text-center">
+                From WhatsApp Chaos to a Professional Studio
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10 mt-16 items-start">
+                
+                <!-- Left Side: The "Before" -->
+                <div class="bg-gray-100 p-6 rounded-2xl shadow-lg border border-gray-200">
+                    <h3 class="font-serif text-2xl font-bold text-red-700 text-center mb-6">The "WhatsApp Chaos"</h3>
+                    <div class="w-full max-w-sm mx-auto bg-green-50 rounded-2xl p-4 border border-gray-200 shadow-inner overflow-hidden">
+                        <!-- Mock WhatsApp Chat -->
+                        <div class="space-y-3">
+                            <div class="bg-white p-3 rounded-xl rounded-bl-none shadow-sm w-11/12">
+                                <p class="text-sm">"Hi, how much for 3kg fondant cake? Superhero theme."</p>
+                                <span class="text-xs text-gray-400 block text-right">10:04 AM</span>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl rounded-bl-none shadow-sm w-11/12">
+                                <p class="text-sm">"Are you free for 21st Nov?"</p>
+                                <span class="text-xs text-gray-400 block text-right">10:05 AM</span>
+                            </div>
+                            <div class="bg-green-100 p-3 rounded-xl rounded-br-none shadow-sm w-11/12 ml-auto">
+                                <p class="text-sm">"Hi! Which superhero? Let me check the date."</p>
+                                <span class="text-xs text-gray-400 block text-right">11:15 AM</span>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl rounded-bl-none shadow-sm w-11/12">
+                                <p class="text-sm">"Spiderman. Pls confirm fast."</p>
+                                <span class="text-xs text-gray-400 block text-right">11:16 AM</span>
+                            </div>
+                             <div class="bg-red-100 text-red-700 p-3 rounded-xl rounded-bl-none shadow-sm w-11/12 line-through">
+                                <p class="text-sm">"Hi, need cake for tomorrow. URGENT."</video>
+                                <span class="text-xs text-red-400 block text-right">1:20 PM (Missed)</span>
+                            </div>
+                            <div class="bg-white p-3 rounded-xl rounded-bl-none shadow-sm w-11/12">
+                                <p class="text-sm">"What's the GPay number?"</p>
+                                <span class="text-xs text-gray-400 block text-right">2:30 PM</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p class="text-center text-gray-600 mt-6">Lost messages, endless back-and-forth, missed orders, and no professional way to manage bookings.</p>
+                </div>
+                
+                <!-- Right Side: The "After" -->
+                <div class="bg-brand-pink-50 p-6 rounded-2xl shadow-xl border-2 border-brand-pink-100 mt-8 md:mt-0">
+                    <h3 class="font-serif text-2xl font-bold text-brand-pink-800 text-center mb-6">The "Professional Studio"</h3>
+                    <div class="w-full max-w-sm mx-auto bg-white rounded-2xl p-4 border border-gray-200 shadow-inner overflow-hidden">
+                        <!-- Mock Order Form -->
+                        <div class="space-y-4">
+                            <div>
+                                <label class="text-sm font-medium text-gray-700">Select Delivery Date</label>
+                                <input type="date" value="2025-11-21" disabled class="w-full mt-1 p-2 bg-gray-100 rounded-md border-gray-300 shadow-sm text-gray-500">
+                            </div>
+                            <div>
+                                <label class="text-sm font-medium text-gray-700">Choose Cake Type</label>
+                                <select disabled class="w-full mt-1 p-2 bg-gray-100 rounded-md border-gray-300 shadow-sm text-gray-500">
+                                    <option>Custom Fondant Masterpiece</option>
+                                    <option>Classic Buttercream</option>
+                                    <option>Cupcakes (Box of 6)</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label class="text-sm font-medium text-gray-700">Your Vision (Theme, Colors, etc.)</label>
+                                <textarea disabled class="w-full mt-1 p-2 bg-gray-100 rounded-md border-gray-300 shadow-sm h-24 text-gray-500" placeholder="e.g., 'Spiderman theme, 3-tier, red and blue...'"></textarea>
+                            </div>
+                            <button disabled class="w-full bg-brand-pink-800 text-white font-bold py-3 rounded-lg shadow-lg opacity-70">
+                                Get Instant Quote & Pay Deposit
+                            </button>
+                        </div>
+                    </div>
+                     <p class="text-center text-brand-pink-900 mt-6">Automated booking, clear details, upfront payments, and a premium experience for your clients.</p>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- 
+      Section 3: "THIS IS HOW IT WORKS" (The Solution)
+      The high-fidelity, scrollable mockup. This is the "WOW" moment.
+    -->
+    <section id="solution" class="py-24 bg-gray-900">
+        <div class="container mx-auto px-2 md:px-6 max-w-7xl">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-white text-center">
+                This Is How It Works
+            </h2>
+            <p class="text-center text-lg text-brand-pink-100 mt-4 mb-12 max-w-2xl mx-auto">
+                We build you a high-fidelity digital studio. This isn't a template—it's a custom-built, premium website.
+                <br><strong class="text-white">Try scrolling inside the mockup below.</strong>
+            </p>
+
+            <!-- The Mockup Frame -->
+            <div class="max-w-6xl mx-auto bg-white rounded-t-xl shadow-2xl overflow-hidden border-b-4 border-brand-gold-400">
+                
+                <!-- Browser Bar -->
+                <div class="h-11 bg-gray-200 flex items-center px-4 space-x-2 border-b border-gray-300">
+                    <div class="w-3 h-3 bg-red-400 rounded-full"></div>
+                    <div class="w-3 h-3 bg-yellow-400 rounded-full"></div>
+                    <div class="w-3 h-3 bg-green-400 rounded-full"></div>
+                    <div class="flex-grow flex justify-center">
+                        <div class="bg-white rounded-full text-sm text-gray-600 px-4 py-1.5 w-full max-w-md text-center shadow-inner">
+                            <span class="text-brand-gold-600">âœ§</span> guddiscakes.com
+                        </div>
+                    </div>
+                </div>
+
+                <!-- The "Website" Content (Scrollable) -->
+                <div class="h-[75vh] max-h-[800px] overflow-y-auto mockup-scrollbar">
+                    
+                    <!-- 1. Her Site's Header -->
+                    <header class="sticky top-0 bg-white/90 backdrop-blur-md z-10 border-b border-gray-100 shadow-sm">
+                        <nav class="container mx-auto px-6 py-5 flex justify-between items-center max-w-5xl">
+                            <div class="font-serif text-3xl font-bold text-brand-pink-900">Sweet Art</div>
+                            <div class="hidden md:flex space-x-6 font-medium text-gray-700">
+                                <a href="#" class="text-brand-pink-800 font-bold">Custom Studio</a>
+                                <a href="#" class="hover:text-brand-pink-800">Shop Classics</a>
+                                <a href="#" class="hover:text-brand-pink-800">Art Gallery</a>
+                                <a href="#" class="hover:text-brand-pink-800">About Ankita</a>
+                            </div>
+                            <a href="#" class="md:hidden bg-brand-pink-800 text-white px-4 py-2 rounded-lg text-sm font-medium">Menu</a>
+                        </nav>
+                    </header>
+
+                    <!-- 2. Her Site's Hero -->
+                    <main>
+                        <section class="bg-brand-pink-50 text-center py-20 px-6">
+                            <h1 class="font-serif text-5xl md:text-6xl font-bold text-brand-pink-900">Where Taste Meets Art</h1>
+                            <p class="mt-4 text-lg text-gray-700 max-w-xl mx-auto">
+                                From bespoke fondant masterpieces to classic confections, every cake from our Kolkata studio is a story. Let's tell yours.
+                            </p>
+                            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
+                                <a href="#" class="bg-brand-pink-800 text-white font-bold py-3 px-8 rounded-lg shadow-lg hover:bg-brand-pink-900 transition duration-300">
+                                    Build Your Custom Cake
+                                </a>
+                                <a href="#" class="bg-white text-brand-pink-800 border-2 border-brand-pink-100 font-bold py-3 px-8 rounded-lg shadow-sm hover:bg-brand-pink-100 transition duration-300">
+                                    Shop Classic Treats
+                                </a>
+                            </div>
+                        </section>
+
+                        <!-- 3. Her Site's "Custom Order Studio" -->
+                        <section class="py-24 px-6 max-w-5xl mx-auto">
+                            <h2 class="font-serif text-4xl font-bold text-gray-900 text-center">The Custom Order Studio</h2>
+                            <p class="text-center text-lg text-gray-600 mt-3">Your vision, our craft. A simple 3-step process for your bespoke cake.</p>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-12 text-center">
+                                <div class="bg-white p-6 rounded-lg">
+                                    <div class="w-16 h-16 bg-brand-gold-400 text-brand-gold-900 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">1</div>
+                                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">Design & Quote</h3>
+                                    <p class="text-gray-600 mt-2">Use our smart form to share your vision, upload inspiration photos, and get an instant quote.</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-lg">
+                                    <div class="w-16 h-16 bg-brand-gold-400 text-brand-gold-900 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">2</div>
+                                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">Confirm & Pay</h3>
+                                    <p class="text-gray-600 mt-2">Secure your date by paying a 50% deposit online. Fully automated and secure.</p>
+                                </div>
+                                <div class="bg-white p-6 rounded-lg">
+                                    <div class="w-16 h-16 bg-brand-gold-400 text-brand-gold-900 rounded-full flex items-center justify-center mx-auto text-2xl font-bold">3</div>
+                                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">Create & Deliver</h3>
+                                    <p class="text-gray-600 mt-2">We get to work! You'll get updates as we craft your masterpiece for your special day.</p>
+                                </div>
+                            </div>
+                        </section>
+
+                        <!-- 4. Her Site's "Art Gallery" -->
+                        <section class="py-24 px-6 bg-brand-pink-50">
+                            <h2 class="font-serif text-4xl font-bold text-brand-pink-900 text-center">The Art Gallery</h2>
+                            <p class="text-center text-lg text-brand-pink-800 mt-3">A taste of our past creations.</p>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-12 max-w-6xl mx-auto">
+                                <!-- Placeholder images -->
+                                <img src="https://placehold.co/400x500/FFE4E9/831843?text=3-Tier+Wedding+Cake" alt="Wedding Cake" class="rounded-lg shadow-md aspect-[4/5] object-cover hover:scale-105 transition-transform duration-300">
+                                <img src="https://placehold.co/400x500/FDE68A/78350F?text=Spiderman+Fondant" alt="Superhero Cake" class="rounded-lg shadow-md aspect-[4/5] object-cover hover:scale-105 transition-transform duration-300">
+                                <img src="https://placehold.co/400x500/FFE4E9/831843?text=Floral+Buttercream" alt="Floral Cake" class="rounded-lg shadow-md aspect-[4/5] object-cover hover:scale-105 transition-transform duration-300">
+                                <img src="https://placehold.co/400x500/FDE68A/78350F?text=Baby+Shower+Theme" alt="Baby Shower Cake" class="rounded-lg shadow-md aspect-[4/5] object-cover hover:scale-105 transition-transform duration-300">
+                            </div>
+                        </section>
+
+                        <!-- 5. Her Site's "Shop Classics" -->
+                        <section class="py-24 px-6 max-w-5xl mx-auto">
+                            <h2 class="font-serif text-4xl font-bold text-gray-900 text-center">Shop Classics</h2>
+                            <p class="text-center text-lg text-gray-600 mt-3">For when you need something sweet, simple, and stunning.</p>
+                            <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8 mt-12">
+                                <!-- Product Card 1 -->
+                                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                                    <img src="https://placehold.co/400x300/FFE4E9/831843?text=Classic+Cupcakes" alt="Cupcakes" class="w-full h-48 object-cover">
+                                    <div class="p-5">
+                                        <h3 class="font-serif text-xl font-semibold text-gray-900">Box of 6 Classic Cupcakes</h3>
+                                        <p class="text-brand-gold-600 font-bold text-lg mt-2">â‚¹800</p>
+                                        <a href="#" class="mt-4 block w-full text-center bg-brand-pink-800 text-white font-medium py-2 rounded-lg text-sm hover:bg-brand-pink-900">Add to Cart</a>
+                                    </div>
+                                </div>
+                                <!-- Product Card 2 -->
+                                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                                    <img src="https://placehold.co/400x300/FFE4E9/831843?text=Chocolate+Truffle" alt="Chocolate Cake" class="w-full h-48 object-cover">
+                                    <div class="p-5">
+                                        <h3 class="font-serif text-xl font-semibold text-gray-900">Decadent Chocolate Truffle (1kg)</h3>
+                                        <p class="text-brand-gold-600 font-bold text-lg mt-2">â‚¹1500</p>
+                                        <a href="#" class="mt-4 block w-full text-center bg-brand-pink-800 text-white font-medium py-2 rounded-lg text-sm hover:bg-brand-pink-900">Add to Cart</a>
+                                    </div>
+                                </div>
+                                <!-- Product Card 3 -->
+                                <div class="border border-gray-200 rounded-lg overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300">
+                                    <img src="https://placehold.co/400x300/FFE4E9/831843?text=Red+Velvet+Cake" alt="Red Velvet Cake" class="w-full h-48 object-cover">
+                                    <div class="p-5">
+                                        <h3 class="font-serif text-xl font-semibold text-gray-900">Classic Red Velvet (1kg)</h3>
+                                        <p class="text-brand-gold-600 font-bold text-lg mt-2">â‚¹1600</p>
+                                        <a href="#" class="mt-4 block w-full text-center bg-brand-pink-800 text-white font-medium py-2 rounded-lg text-sm hover:bg-brand-pink-900">Add to Cart</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </main>
+
+                    <!-- 6. Her Site's Footer -->
+                    <footer class="p-10 bg-brand-pink-900 text-brand-pink-100 text-center">
+                        <p class="font-serif text-2xl font-medium">Sweet Art by Ankita</p>
+                        <p class="mt-2 text-sm text-brand-pink-100/70">Kolkata, India</p>
+                        <p class="mt-4 text-xs text-brand-pink-100/50">Copyright Â© 2025. All rights reserved.</p>
+                    </footer>
+
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 
+      Section 4: The Features
+      Simple, benefit-driven cards.
+    -->
+    <section class="py-24 bg-brand-pink-50">
+        <div class="container mx-auto px-6 max-w-6xl">
+            <h2 class="font-serif text-4xl md:text-5xl font-bold text-brand-pink-900 text-center">
+                Your Complete Digital Studio
+            </h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mt-16">
+                <!-- Feature Card 1 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <svg class="w-12 h-12 text-brand-gold-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6.75 3v2.25M17.25 3v2.25M3 18.75V7.5a2.25 2.25 0 012.25-2.25h13.5A2.25 2.25 0 0121 7.5v11.25m-18 0A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75m-18 0v-7.5A2.25 2.25 0 015.25 9h13.5A2.25 2.25 0 0121 11.25v7.5m-16.5-7.5h16.5m-16.5 3.75h16.5m-16.5 3.75h16.5M10.125 15h3.75" />
+                    </svg>
+                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">Automated Custom Orders</h3>
+                    <p class="text-gray-600 mt-2">Stop the back-and-forth. A smart form captures details, checks your availability, and provides instant quotes for your high-end fondant cakes.</p>
+                </div>
+                <!-- Feature Card 2 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <svg class="w-12 h-12 text-brand-gold-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h6m3-3.75l-3 3m0 0l-3-3m3 3V1.5m6 5.25v11.25m6-11.25v11.25m0 0H5.25m16.5 0H21m-1.5 0H5.25m9 3.75h.008v.008H14.25v-.008z" />
+                    </svg>
+                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">Secure Upfront Payments</h3>
+                    <p class="text-gray-600 mt-2">No more chasing payments. We'll integrate Razorpay or Stripe to secure your bookings with deposits or full payments, 100% online.</p>
+                </div>
+                <!-- Feature Card 3 -->
+                <div class="bg-white p-8 rounded-2xl shadow-lg hover:shadow-xl transition-shadow duration-300">
+                    <svg class="w-12 h-12 text-brand-gold-500" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 18.75l-.813-2.846a4.5 4.5 0 00-3.09-3.09L2.25 12l2.846-.813a4.5 4.5 0 003.09-3.09L9 5.25l.813 2.846a4.5 4.5 0 003.09 3.09L15.75 12l-2.846.813a4.5 4.5 0 00-3.09 3.09zM18.259 8.715L18 9.75l-.259-1.035a3.375 3.375 0 00-2.455-2.456L14.25 6l1.036-.259a3.375 3.375 0 002.455-2.456L18 2.25l.259 1.035a3.375 3.375 0 002.456 2.456L21.75 6l-1.035.259a3.375 3.375 0 00-2.456 2.456zM16.898 20.624L16.5 21.75l-.398-1.126a3.375 3.375 0 00-2.456-2.456L12.75 18l1.126-.398a3.375 3.375 0 002.456-2.456L16.5 14.25l.398 1.126a3.375 3.375 0 002.456 2.456L20.25 18l-1.126.398a3.375 3.375 0 00-2.456 2.456z" />
+                    </svg>
+                    <h3 class="font-serif text-2xl font-semibold text-gray-900 mt-5">A "Gleeful" Professional Brand</h3>
+                    <p class="text-gray-600 mt-2">Move from a simple WhatsApp link to a stunning, premium website that reflects the high-end quality of your art. Your brand finally gets the home it deserves.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- 
+      Section 5: The Call to Action
+      The final, clear conversion point.
+    -->
+    <section class="py-24 bg-white">
+        <div class="container mx-auto px-6 max-w-3xl text-center">
+            <h2 class="font-serif text-5xl md:text-6xl font-bold text-gray-900">
+                Ready to build your studio?
+            </h2>
+            <p class="text-lg text-gray-600 mt-6 max-w-xl mx-auto">
+                Stop managing chaos and start creating art. We can have the first version of your new studio live in as little as 14 days.
+            </p>
+            <a href="https://instagram.com/jetweblabs/" class="inline-block bg-brand-gold-400 text-brand-gold-900 font-bold text-xl py-4 px-12 rounded-lg shadow-lg hover:bg-brand-gold-500 transition-all duration-300 transform hover:scale-105 mt-10">
+                Let's Book a 15-min Call
+            </a>
+        </div>
+    </section>
+
+    <!-- 
+      Footer
+      A simple sign-off.
+    -->
+    <footer class="py-10 bg-gray-900 text-gray-400 text-center">
+        <p class="text-sm">A demo proposal for Ankita at Sweet Art.</p>
+        <p class="text-xs text-gray-500 mt-1">Crafted with love by JetWeb Labs</p>
+    </footer>
+
+</body>
+</html>
